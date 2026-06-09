@@ -1,0 +1,8 @@
+{
+  "name": "EcoMind AI",
+  "description": "An Intelligent Carbon Footprint Awareness and Sustainability Coaching Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
